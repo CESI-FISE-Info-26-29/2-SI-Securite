@@ -6,11 +6,21 @@ FISE Informatique 26/29, annee A3 (2026/2027), CESI Montpellier.
 |:--|:--|
 | Periode | 16/11/2026 au 27/11/2026 |
 | Moodle | [Bloc Moodle](https://moodle.cesi.fr/course/view.php?id=6347) |
-| Soutenance | (date a confirmer) |
+| Soutenance | 27/11/2026 (30 min par groupe) |
 
 ## Le projet en bref
 
-(A completer : contexte, ce qui est construit, taille des equipes.)
+Initiation aux concepts du systeme d'information et a la securite des donnees. Projet fil rouge : securisation et deploiement d'une architecture informatique, en groupes de 4. Trois boucles PBL (Active Directory et DNS, GPO, securite) avec workshops, prosits et projet en autonomie.
+
+## Livrables
+
+| Livrable | Contenu |
+|:--|:--|
+| 1 | Un schema d'infrastructure |
+| 2 | Un document de sensibilisation a la cybersecurite |
+| 3 | Une maquette technique realiste (demonstration en soutenance) |
+
+Progression detaillee : `ressources/progression-2026-2027.md`. Acquis d'apprentissage vises : `evaluation/tableau-aav.md`.
 
 ## Livrables et echeances
 
